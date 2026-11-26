@@ -91,7 +91,7 @@ export function TvSeasonsSection({ show }: { show: MediaDetails }) {
           {seasonQuery.data.episodes.map((episode) => (
             <article
               key={episode.id}
-              className="grid gap-4 py-4 sm:grid-cols-[minmax(160px,240px)_1fr] sm:items-center sm:gap-6"
+              className="grid grid-cols-[96px_minmax(0,1fr)] items-center gap-3 py-4 sm:grid-cols-[minmax(160px,240px)_1fr] sm:gap-6"
             >
               <div className="relative aspect-video overflow-hidden rounded-md bg-white/5">
                 {episode.still_path ? (
