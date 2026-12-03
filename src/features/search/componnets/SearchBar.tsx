@@ -8,14 +8,14 @@ export default function SearchBar() {
   const location = useLocation();
   const [text, setText] = useState('');
   const [open, setOpen] = useState(false);
-  const wrapperRef = useRef<HTMLDivElement>(null); //
-  const inputRef = useRef<HTMLInputElement>(null) //
+  const wrapperRef = useRef<HTMLDivElement>(null); // Ref to the wrapper div
+  const inputRef = useRef<HTMLInputElement>(null) // Ref to the input element
   const debouncedText = useDebounce(text, 1000); // Wait 1000ms after typing stops
   const hasQuery = debouncedText.trim().length >= 3; // Only search if query is at least 3 characters
 
   const { data, isLoading, isError } = useSearchMulti(1, debouncedText);
 
-  console.log('Search results:', data);
+  // console.log('Search results:', data);
   const results = data?.results.filter(
     (item) => item.media_type === 'movie' || item.media_type === 'tv'
   );
