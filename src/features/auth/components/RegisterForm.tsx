@@ -5,7 +5,7 @@ import {
   type RegisterFormValues,
 } from '../schemas/auth.schema';
 import { useAuthStore } from '../store/authStore';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -42,7 +42,7 @@ export default function RegisterForm() {
     setTimeout(() => navigate('/home'), 2000);
   };
   return (
-    <Card className="w-full max-w-sm mx-auto mt-20">
+    <Card className="relative z-10 mx-auto w-full max-w-sm border-white/10 bg-black/75 text-white shadow-2xl backdrop-blur-md">
       <CardHeader>
         <CardTitle className="text-center">Create Account</CardTitle>
       </CardHeader>
@@ -134,6 +134,15 @@ export default function RegisterForm() {
             </Button>
           </form>
         )}
+        <p className="mt-4 text-center text-sm text-white/80">
+          Already have an account?
+          <Link
+            to="/login"
+            className="text-blue-500 ml-1"
+          >
+            Login
+          </Link>
+        </p>
       </CardContent>
     </Card>
   );

@@ -128,3 +128,18 @@
     @apply font-sans;
   }
 }
+
+.auth-background {
+  position: relative;
+  isolation: isolate;
+  background:
+    url('/cinema-pro-image.png') center / cover no-repeat;
+}
+
+.auth-background::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(0, 0, 0, 0.48);
+}

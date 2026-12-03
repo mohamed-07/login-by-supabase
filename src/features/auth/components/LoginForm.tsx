@@ -41,7 +41,7 @@ export default function LoginForm() {
     navigate('/home');
   };
   return (
-    <Card className="w-full max-w-sm mx-auto mt-20">
+    <Card className="relative z-10 mx-auto w-full max-w-sm border-white/10 bg-black/75 text-white shadow-2xl backdrop-blur-md">
       <CardHeader>
         <CardTitle className="text-center">Sign In</CardTitle>
         <CardDescription className="text-center">
